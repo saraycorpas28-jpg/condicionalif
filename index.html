@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>uso del condicional if</title>>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+    <h1 style="text-align: center; color: hsl(251, 100%, 68%);" >registro de notas</h1>
+    <br>
+   
+     <script>
+        let nombre = prompt("ingrese el nombre y apellido del estudiante:");
+        let nota1 = prompt("ingrese su primera nota(0-5)");
+        let nota2 = prompt("ingrese su segunda nota(0-5)");
+        let nota3 = prompt("ingrese su tercera nota(0-5)");
+        let promedio = (parseFloat(nota1) + parseFloat(nota2) + parseFloat(nota3)) / 3;
+        let Mensaje= "";
+
+         if (Number.isNaN(promedio)) {
+            document.write("Entrada no válida. Asegúrese de ingresar números.");
+        } else if (promedio >= 4.0) {
+             Mensaje = "excelente aprobado con honores "
+             document.body.style.color = "green";
+    
+        } else if (promedio >= 3.0 && promedio < 4.0) {
+            Mensaje = "aprobado "
+            document.body.style.color ="greenyellow";
+        } else if (promedio >= 2.0 && promedio < 3.0) {
+            Mensaje = "debe preocuparse "
+            document.body.style = "orange";
+        } else {
+            Mensaje = "reprobado "
+            document.body.style.color = "red";
+        }
+        document.write(" el estudiante:" +nombre+"");
+        document.write(" tiene un promedio de " + promedio.toFixed(1) + " su estado es: " + Mensaje);
+        document.write("</p>");                                 
+
+    </script>
+    </body>
+  
+</body>
+</html>
